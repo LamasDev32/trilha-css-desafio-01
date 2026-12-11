@@ -1,0 +1,204 @@
+@import url('resset.css');
+
+:root {
+    --color-background: #0A0A0A;
+    --color-primary: #33A8DB;
+    --color-primary-light: #31A8DD;
+    --color-primary-dark: #1472B7;
+    --color-primary-border: rgba(51, 168, 219, .5);
+    --color-text: #fff;
+}
+
+/* Global Styles */
+
+body {
+    background-color: var(--color-background);
+}
+
+section {
+    margin: clamp(3rem, 8vw, 6.25rem) auto;
+}
+
+h2 {
+    font-size: 2rem;
+    color: var(--color-primary);
+    font-weight: bold;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 24px;
+}
+
+p {
+    color: var(--color-text);
+    font-size: 1.25rem;
+}
+
+/* Banner Styles */
+
+.banner {
+    background-image: linear-gradient(rgba(0, 0, 0, .6), rgba(49, 168, 221, .2), rgba(0, 0, 0, .6)), url(../images/banner.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 600px;
+    padding: 60px 1rem 3rem;
+    border-bottom: 1px solid var(--color-primary-border);
+}
+
+.banner .banner-content {
+    color: var(--color-text);
+    width: min(600px, 100%);
+    margin: auto;
+    text-align: center;
+}
+
+.banner .logo {
+    background-color: rgba(0, 0, 0, .2);
+    height: clamp(160px, 35vw, 260px);
+    width: clamp(160px, 35vw, 260px);
+    margin: auto;
+    border-radius: 50%;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+.banner .logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.banner h1 {
+    font-size: clamp(1.75rem, 5vw, 2.5rem);
+    font-weight: 900;
+    text-transform: uppercase;
+    color: transparent;
+    background: -webkit-linear-gradient(var(--color-primary), var(--color-primary-dark));
+    -webkit-background-clip: text;
+    background-clip: text;
+}
+
+.banner p {
+    margin: 16px 0 24px;
+}
+
+.banner .banner-content button {
+    color: var(--color-primary-light);
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 16px 32px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    background-color: transparent;
+    border-image: linear-gradient(#3BA1CD, #1572B7);
+    border-image-slice: 10;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: color 0.3s ease-in-out, font-size 0.3s ease-in-out;
+}
+
+.banner .banner-content button:hover {
+    font-weight: bold;
+    font-size: 1.1rem;
+    color: var(--color-text);
+}
+
+/* Courses Styles */
+
+#course-content {
+    width: min(800px, calc(100% - 2rem));
+    text-align: center;
+}
+
+#course-content .modules-list {
+    margin: 24px 0;
+}
+
+#course-content .modules-list .module {
+    color: var(--color-text);
+    width: min(530px, 100%);
+    margin: 0 auto 24px;
+    border: 1px solid var(--color-primary);
+    background-color: #252525;
+    padding: 16px;
+    border-radius: 100px;
+    box-shadow: inset -5px 6px 8px rgba(0, 0, 0, 0.7);
+    line-height: 1.5;
+}
+
+#course-content .modules-list .module span {
+    color: var(--color-primary);
+}
+
+/* Transform-world */
+
+#transform-world {
+    min-height: 560px;
+    background-size: cover;
+    background-image: url('../images/woman-code.png');
+    background-attachment: fixed;
+    background-position: center;
+    border-top: 1px solid var(--color-primary-border);
+    border-bottom: 1px solid var(--color-primary-border);
+    padding: clamp(4rem, 15vw, 12.5rem);
+    display: flex;
+    align-items: center;
+}
+
+#transform-world p {
+    font-weight: 900;
+    font-size: clamp(1.75rem, 5vw, 2.5rem);
+    text-transform: lowercase;
+    max-width: 250px;
+    text-shadow: 3px 2px var(--color-primary);
+}
+
+/* Profissional Challenges */
+
+#professional-challenges {
+    text-align: center;
+    width: min(800px, calc(100% - 2rem));
+}
+
+#professional-challenges img {
+    width: 100%;
+    height: auto;
+    margin: 32px 0;
+}
+
+/* Footer */
+
+footer {
+    padding: clamp(2.5rem, 8vw, 3.75rem) 1rem;
+    text-align: center;
+    background-image: linear-gradient(rgba(50, 168, 219, .0), rgba(50, 168, 219, .2));
+    border-top: 1px solid var(--color-primary-border);
+}
+
+footer .dio-logo {
+    width: min(300px, 100%);
+}
+
+@media (max-width: 600px) {
+    h2 {
+        font-size: 1.5rem;
+        letter-spacing: 2px;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+
+    .banner {
+        min-height: auto;
+    }
+
+    #transform-world {
+        min-height: 400px;
+        padding: 3rem 2rem;
+        background-attachment: scroll;
+    }
+
+    #professional-challenges img {
+        margin: 24px 0;
+    }
+}

@@ -126,14 +126,13 @@ p {
     transition: all .3s ease-in-out;
 }
 
+#course-content .modules-list .module span {
+    color: var(--color-primary);
+}
+
 #course-content .modules-list .module:hover {
     background-color: #0A0A0A;
     font-size: 1.2rem;
-}
-
-
-#course-content .modules-list .module span {
-    color: var(--color-primary);
 }
 
 /* Transform-world */
